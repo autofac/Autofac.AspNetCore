@@ -6,7 +6,7 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.DependencyInjection;
 using NSubstitute;
 
-namespace Autofac.Integration.AspNetCore.Test;
+namespace Autofac.Integration.AspNetCore.Specification.Test;
 
 public class AutofacWebHostBuilderExtensionsTests
 {
