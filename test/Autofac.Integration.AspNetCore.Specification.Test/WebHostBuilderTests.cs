@@ -8,10 +8,10 @@ using NSubstitute;
 
 namespace Autofac.Integration.AspNetCore.Specification.Test;
 
-public class AutofacWebHostBuilderExtensionsTests
+public class WebHostBuilderTests
 {
     [Fact]
-    public void UseAutofacAddsFactoryProviderToServiceCollection()
+    public void UseAutofacRegistersServiceProviderFactoryWithConfiguration()
     {
         var webHostBuilder = Substitute.For<IWebHostBuilder>();
 
